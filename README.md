@@ -1,5 +1,14 @@
-## Hi there 👋 I'm Artem
 
+# Hi there 👋 I'm Artem
+
+I am an incoming Software Engineering student focusing on Python development, algorithm design, and applied mathematics..
+
+
+
+### 📬 Contact Information
+
+* **Telegram:** `@ArtemVayl`
+* **Email:** `marmarius7777@gmail.com`
 <!--
 **ArtemVayl1/ArtemVayl1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
