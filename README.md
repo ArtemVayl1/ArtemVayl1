@@ -1,7 +1,7 @@
 
 # Hi there 👋 I'm Artem
 
-I am an incoming Software Engineering student focusing on Python development, algorithm design, and applied mathematics..
+I am an incoming Software Engineering student focusing on Python development, algorithm design, and applied mathematics.
 
 
 
@@ -9,6 +9,11 @@ I am an incoming Software Engineering student focusing on Python development, al
 
 * **Telegram:** `@ArtemVayl`
 * **Email:** `marmarius7777@gmail.com`
+
+### Fun facts:
+* I like anime
+* I enjoy working out
+* Interested in competitive programming
 <!--
 **ArtemVayl1/ArtemVayl1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
