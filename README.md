@@ -5,6 +5,10 @@ I am an incoming Software Engineering student focusing on Python development, al
 
 
 
+### Open to collaboration
+
+I'm always open to collaborating on interesting projects, joining hackathon teams, and participating in competitive programming contests.
+
 ### 📬 Contact Information
 
 * **Telegram:** `@ArtemVayl`
