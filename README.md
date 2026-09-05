@@ -1,7 +1,7 @@
 
 Hi there 👋 I'm Artem
 
-I am an incoming Software Engineering student focusing on Python development, algorithm design, and applied mathematics.
+Software Engineering student at Volgograd State Technical University, focusing on Python development, algorithm design, and applied mathematics.
 
 ### Open to collaboration
 
